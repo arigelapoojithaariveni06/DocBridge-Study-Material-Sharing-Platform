@@ -1,0 +1,2 @@
+{"name":"docbridge","version":"1.0.0","scripts":{"start":"node server.js"},
+"dependencies":{"express":"^4.21.2","mongoose":"^8.9.0","multer":"^2.0.2"}}
